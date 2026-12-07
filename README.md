@@ -9,7 +9,7 @@ Sentinel Data Protection is a fictional enterprise security platform designed to
 
 ## Documentation
 
-This repository contains technical documentation for installation, configuration, administration, and troubleshooting. For the complete documentation, refer to <a href="https://dhanashekar-raja.github.io/sentinel-data-protection/" target="_blank" rel="_noopener">Sentinel Data Protection</a>
+This repository contains technical documentation for installation, configuration, administration, and troubleshooting. For the complete documentation, refer to <a href="https://dhanashekar-raja.github.io/sentinel-data-protection/" target="_blank" rel="_noopener">Sentinel Data Protection.</a>
 
 ## Documentation Structure
 
