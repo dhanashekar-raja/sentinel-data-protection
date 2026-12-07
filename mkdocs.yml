@@ -34,8 +34,8 @@ theme:
     code: Roboto Mono
 
   features:
-    - navigation.tabs
     - navigation.sections
+    - naviation.tabs
     - navigation.top
     - navigation.indexes
     - navigation.tabs.sticky
@@ -59,6 +59,8 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - tables
+  - pymdownx.tasklist:
+      custom_checkbox: true
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.tabbed:
